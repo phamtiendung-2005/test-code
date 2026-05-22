@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rửa Xe Pro - Dịch vụ rửa xe chuyên nghiệp</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="navbar-brand">
+          <h1>🚗 Rửa Xe Pro</h1>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Trang chủ</a></li>
+          <li><a href="#services">Dịch vụ</a></li>
+          <li><a href="#pricing">Giá</a></li>
+          <li><a href="#booking">Đặt lịch</a></li>
+          <li><a href="#contact">Liên hệ</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h2>Rửa Xe Sạch Sẽ - Giữ Xe Bền Lâu</h2>
+        <p>Dịch vụ rửa xe chuyên nghiệp với quy trình hiện đại</p>
+        <a href="#booking" class="btn btn-primary">Đặt lịch ngay</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Dịch Vụ Của Chúng Tôi</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fas fa-water"></i>
+            <h3>Rửa Xe Cơ Bản</h3>
+            <p>Rửa ngoài, làm sạch bụi bẩn, lau khô hoàn toàn</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-spray-can"></i>
+            <h3>Rửa Xe Nội Thất</h3>
+            <p>Hút bụi, vệ sinh ghế, làm sạch kính, mùi hương</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Bảo Vệ Bóng</h3>
+            <p>Phủ nước, wax bảo vệ sơn, giữ bóng bẫy</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-gem"></i>
+            <h3>Bóc Kính</h3>
+            <p>Làm sạch kính xe, xử lý vết bụi, chất lượng cao</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-vacuum"></i>
+            <h3>Làm Sạch Sâu</h3>
+            <p>Vệ sinh toàn bộ xe, xử lý khuẩn ngoài khoảng</p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-car"></i>
+            <h3>Bộ Gói Toàn Diện</h3>
+            <p>Kết hợp tất cả dịch vụ, giá ưu đãi tối đa</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+      <div class="container">
+        <h2 class="section-title">Bảng Giá</h2>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3>Xe Nhỏ</h3>
+            <p class="price">150,000 ₫</p>
+            <ul class="features">
+              <li>✓ Rửa ngoài hoàn toàn</li>
+              <li>✓ Làm sạch kính</li>
+              <li>✓ Lau khô</li>
+            </ul>
+            <button class="btn btn-secondary">Chọn</button>
+          </div>
+          <div class="pricing-card featured">
+            <span class="badge">Phổ Biến</span>
+            <h3>Xe Trung Bình</h3>
+            <p class="price">250,000 ₫</p>
+            <ul class="features">
+              <li>✓ Rửa ngoài hoàn toàn</li>
+              <li>✓ Làm sạch kính</li>
+              <li>✓ Vệ sinh nội thất cơ bản</li>
+              <li>✓ Phủ nước bảo vệ</li>
+            </ul>
+            <button class="btn btn-primary">Chọn</button>
+          </div>
+          <div class="pricing-card">
+            <h3>Xe Lớn</h3>
+            <p class="price">350,000 ₫</p>
+            <ul class="features">
+              <li>✓ Rửa ngoài hoàn toàn</li>
+              <li>✓ Làm sạch kính</li>
+              <li>✓ Vệ sinh nội thất đầy đủ</li>
+              <li>✓ Phủ nước + Wax</li>
+              <li>✓ Nước hoa xe</li>
+            </ul>
+            <button class="btn btn-secondary">Chọn</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+      <div class="container">
+        <h2 class="section-title">Đặt Lịch Rửa Xe</h2>
+        <form id="bookingForm" class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Tên của bạn</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Số điện thoại</label>
+              <input type="tel" id="phone" name="phone" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label for="carType">Loại xe</label>
+              <select id="carType" name="carType" required>
+                <option value="">Chọn loại xe</option>
+                <option value="small">Xe nhỏ</option>
+                <option value="medium">Xe trung bình</option>
+                <option value="large">Xe lớn</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Ngày rửa</label>
+              <input type="date" id="date" name="date" required />
+            </div>
+            <div class="form-group">
+              <label for="time">Thời gian</label>
+              <input type="time" id="time" name="time" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="service">Dịch vụ</label>
+            <select id="service" name="service" required>
+              <option value="">Chọn dịch vụ</option>
+              <option value="basic">Rửa xe cơ bản</option>
+              <option value="interior">Rửa xe nội thất</option>
+              <option value="protection">Bảo vệ bóng</option>
+              <option value="glass">Bóc kính</option>
+              <option value="deep">Làm sạch sâu</option>
+              <option value="complete">Bộ gói toàn diện</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Ghi chú thêm</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-large">
+            Đặt lịch
+          </button>
+          <div id="formMessage" class="form-message"></div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Liên Hệ Với Chúng Tôi</h2>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>Địa chỉ</h3>
+            <p>123 Đường Lê Lợi, Quận 1, TP. Hồ Chí Minh</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <h3>Điện thoại</h3>
+            <p><a href="tel:+84912345678">+84 (912) 345-678</a></p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <h3>Giờ làm việc</h3>
+            <p>Thứ 2 - Thứ 7: 8:00 - 18:00<br />Chủ Nhật: 9:00 - 17:00</p>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <h3>Email</h3>
+            <p><a href="mailto:info@ruaxepro.com">info@ruaxepro.com</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Rửa Xe Pro. Bảo lưu mọi quyền.</p>
+        <div class="social-links">
+          <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MVC Architecture -->
+    <!-- Services -->
+    <script src="js/services/ApiService.js"></script>
+
+    <!-- Models -->
+    <script src="js/models/BookingModel.js"></script>
+
+    <!-- Views -->
+    <script src="js/views/Views.js"></script>
+
+    <!-- Controllers -->
+    <script src="js/controllers/AppController.js"></script>
+  </body>
+</html>
