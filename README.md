@@ -277,12 +277,14 @@ fetch('http://localhost:8080/api/bookings')
 Truy cập: `http://localhost:8080/h2-console`
 
 **Đăng nhập:**
+
 - Driver: `org.h2.Driver`
 - JDBC URL: `jdbc:h2:mem:testdb`
 - Username: `sa`
 - Password: (để trống)
 
 **SQL Queries:**
+
 ```sql
 -- Xem tất cả đặt lịch
 SELECT * FROM bookings;
@@ -314,3 +316,4 @@ SELECT COUNT(*) FROM bookings;
 
 **Phiên bản**: 2.0.0 (Backend + Database Integration)
 **Cập nhật lần cuối**: Tháng 5, 2026
+# test-code
